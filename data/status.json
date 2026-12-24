@@ -1,40 +1,40 @@
 {
-  "builtAt": "2026-12-23T11:25:34.538Z",
+  "builtAt": "2026-12-24T11:51:06.384Z",
   "stores": [
     {
       "store": "igeek",
       "name": "iGeek Megastore",
       "ok": true,
-      "products": 5628,
-      "seconds": 214
+      "products": 5647,
+      "seconds": 226
     },
     {
       "store": "gameon",
       "name": "GameOn JO",
       "ok": true,
       "products": 2499,
-      "seconds": 45
+      "seconds": 46
     },
     {
       "store": "pccircle",
       "name": "PC Circle",
       "ok": true,
-      "products": 4256,
-      "seconds": 829
+      "products": 4258,
+      "seconds": 912
     },
     {
       "store": "compujordan",
       "name": "Compu Jordan",
       "ok": true,
-      "products": 3245,
-      "seconds": 239
+      "products": 3249,
+      "seconds": 230
     },
     {
       "store": "citycenter",
       "name": "City Center Computers",
       "ok": true,
-      "products": 9318,
-      "seconds": 3397
+      "products": 9315,
+      "seconds": 3384
     },
     {
       "store": "orientalstore",
@@ -43,7 +43,7 @@
       "error": "no products could be read from this store",
       "products": 3683,
       "keptPrevious": true,
-      "seconds": 24
+      "seconds": 26
     },
     {
       "store": "social",
